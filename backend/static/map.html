@@ -42,7 +42,12 @@
                 <aside class="sidebar">
                     <h2>Выберите город</h2>
                     <form id="city-form">
-                        <input id="city-input" type="text" placeholder="Ваш город" autocomplete="off">
+                        <label for="city-input">Город</label>
+                        <input type="text" id="city-input" list="city-list" placeholder="Москва или Санкт-Петербург" autocomplete="off">
+                        <datalist id="city-list">
+                            <option value="Москва">
+                            <option value="Санкт-Петербург">
+                        </datalist>
                         <button class="btn" type="submit">Найти кинотеатры</button>
                     </form>
 

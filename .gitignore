@@ -1,9 +1,19 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
 .env
 venv/
+
+# База данных (не коммитим!)
 backend/cinelib.db
 backend/cinelib.db-shm
 backend/cinelib.db-wal
-.DS_Store
+
+# IDE
 .vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
